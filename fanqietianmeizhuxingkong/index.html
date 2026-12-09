@@ -1,0 +1,761 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>番茄天美丶星空_番茄天美星空影视创作平台_番茄天美星空品牌资讯</title>
+<meta name="description" content="番茄天美丶星空是面向影迷与创作者的星空影视内容品牌，提供精选片单、幕后解析、创作者社区与放映资讯，让每一次观影都通往同一片星空。">
+<meta name="keywords" content="番茄天美丶星空,番茄天美星空,星空影视,影视创作平台">
+<meta name="author" content="番茄天美丶星空">
+<meta property="og:title" content="番茄天美丶星空_番茄天美星空影视创作平台_番茄天美星空品牌资讯">
+<meta property="og:description" content="番茄天美丶星空是面向影迷与创作者的星空影视内容品牌，提供精选片单、幕后解析、创作者社区与放映资讯。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231b2145'/%3E%3Ccircle cx='32' cy='30' r='11' fill='%23f0654a'/%3E%3Cpath d='M32 46c2-9 8-14 16-16-6 9-8 14-8 22z' fill='%23e8b44a'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#1b2145;
+  --ink-soft:#3a4270;
+  --brand:#f0654a;
+  --brand-deep:#c9432c;
+  --gold:#e8b44a;
+  --sky:#eef1fb;
+  --paper:#fdfbf7;
+  --line:#dfe3f3;
+  --muted:#606a92;
+  --shadow:0 10px 30px rgba(27,33,69,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,3.6vw,2.7rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,2.4vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1140px,92vw);margin:0 auto}
+.eyebrow{display:inline-block;font-size:.78rem;letter-spacing:.22em;color:var(--brand-deep);font-weight:700;text-transform:uppercase;margin-bottom:.5em}
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:.6em 1em;z-index:99}
+.skip:focus{left:1em;top:1em}
+
+/* header */
+header.site{position:sticky;top:0;z-index:50;background:rgba(253,251,247,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;color:var(--ink);white-space:nowrap}
+.logo:hover{text-decoration:none}
+.logo .mark{width:34px;height:34px;border-radius:10px;background:radial-gradient(circle at 32% 30%,#ff8a6d,var(--brand) 55%,var(--brand-deep));position:relative;flex:0 0 auto}
+.logo .mark::after{content:"";position:absolute;right:-3px;bottom:-3px;width:14px;height:14px;border-radius:50%;background:var(--gold)}
+.logo em{font-style:normal;color:var(--brand-deep)}
+.menu{display:flex;gap:.2rem;margin-left:auto;list-style:none;padding:0}
+.menu a{display:block;padding:.45em .7em;border-radius:10px;color:var(--ink-soft);font-size:.92rem;font-weight:500}
+.menu a:hover,.menu a:focus{background:var(--sky);color:var(--ink);text-decoration:none}
+.menu a.active{color:var(--brand-deep);background:#fdeae5}
+.nav-tools{display:flex;align-items:center;gap:.5rem}
+.toggle{display:none;background:#fff;border:1px solid var(--line);border-radius:10px;padding:.45em .7em;font-size:1rem;cursor:pointer;color:var(--ink)}
+.toggle:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.btn{display:inline-block;border:none;cursor:pointer;font:inherit;font-weight:600;border-radius:999px;padding:.62em 1.25em;background:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(240,101,74,.28);transition:transform .18s ease,background .18s ease}
+.btn:hover{background:var(--brand-deep);text-decoration:none;transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.btn.ghost{background:#fff;color:var(--brand-deep);border:1px solid #f3c3b8;box-shadow:none}
+.btn.ghost:hover{background:#fdeae5;color:var(--brand-deep)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:
+  radial-gradient(900px 460px at 85% -10%,rgba(232,180,74,.22),transparent 60%),
+  radial-gradient(700px 420px at 10% 110%,rgba(240,101,74,.16),transparent 62%),
+  linear-gradient(160deg,#1b2145 0%,#262e5c 52%,#333b6e 100%);
+  color:#f5f6ff;padding:clamp(2.6rem,6vw,4.6rem) 0 clamp(2.4rem,5vw,3.6rem)}
+.hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(#fff 1px,transparent 1px);background-size:34px 34px;opacity:.07;pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;position:relative}
+.hero h1{color:#fff}
+.hero h1 span{color:var(--gold)}
+.hero p{color:#cfd5f2;max-width:34em}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none;padding:0;margin:1.2rem 0}
+.hero-tags li{font-size:.82rem;border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:.28em .9em;color:#e7eafc}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:.4rem}
+.hero-cta .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.45)}
+.hero-cta .btn.ghost:hover{background:rgba(255,255,255,.12);color:#fff}
+.hero-card{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:22px;padding:1.1rem;backdrop-filter:blur(6px)}
+.hero-card img{border-radius:14px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-card dl{display:grid;grid-template-columns:repeat(3,1fr);gap:.4rem;margin:.9rem 0 0;text-align:center}
+.hero-card dt{font-size:.72rem;color:#c3caea;letter-spacing:.08em}
+.hero-card dd{margin:.1rem 0 0;font-weight:800;font-size:1.12rem;color:var(--gold)}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,3.9rem) 0}
+section:nth-of-type(even){background:var(--sky)}
+.sec-head{max-width:44em;margin-bottom:1.8rem}
+.sec-head p{color:var(--muted)}
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem;box-shadow:0 2px 10px rgba(27,33,69,.04);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9d1ee}
+.card h3{color:var(--ink)}
+.card p{color:var(--ink-soft);margin-bottom:0}
+.card .num{font-weight:800;color:var(--brand);font-size:.85rem;letter-spacing:.16em}
+.pill{display:inline-block;font-size:.75rem;padding:.2em .75em;border-radius:999px;background:#fdeae5;color:var(--brand-deep);font-weight:600;margin-bottom:.7rem}
+
+/* film list / filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.3rem}
+.chip{border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;padding:.4em 1em;font:inherit;font-size:.88rem;cursor:pointer;transition:.18s}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.chip:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+#searchInput{flex:1 1 220px;min-width:180px;padding:.55em .95em;border:1px solid var(--line);border-radius:999px;font:inherit;font-size:.9rem;background:#fff}
+#searchInput:focus{outline:3px solid rgba(232,180,74,.55);border-color:var(--gold)}
+.film{display:flex;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:.9rem;transition:.2s}
+.film:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.film img{width:118px;flex:0 0 118px;aspect-ratio:3/4;object-fit:cover;border-radius:12px}
+.film .meta{font-size:.8rem;color:var(--muted);margin:0 0 .25em}
+.film h3{margin-bottom:.3em;font-size:1.05rem}
+.film p{font-size:.9rem;color:var(--ink-soft);margin:0}
+.film .acts{margin-top:.6em;display:flex;gap:.4rem;flex-wrap:wrap}
+.mini{font:inherit;font-size:.8rem;border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;padding:.3em .8em;cursor:pointer;transition:.18s}
+.mini:hover{border-color:var(--brand);color:var(--brand-deep)}
+.mini[aria-pressed="true"]{background:#fdeae5;border-color:#f3c3b8;color:var(--brand-deep);font-weight:600}
+.mini:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.hint{color:var(--muted);font-size:.9rem;margin:.2rem 0 1rem}
+.hidden{display:none !important}
+
+/* stats band */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.stats div{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem .6rem}
+.stats strong{display:block;font-size:clamp(1.35rem,2.6vw,1.9rem);color:var(--brand-deep)}
+.stats span{font-size:.82rem;color:var(--muted)}
+
+/* timeline */
+.timeline{list-style:none;padding:0;margin:0;border-left:2px solid #ccd4ef}
+.timeline li{position:relative;padding:0 0 1.5rem 1.6rem}
+.timeline li::before{content:"";position:absolute;left:-7px;top:.45em;width:12px;height:12px;border-radius:50%;background:var(--brand);box-shadow:0 0 0 3px #fdeae5}
+.timeline time{display:block;font-size:.8rem;color:var(--brand-deep);font-weight:700;letter-spacing:.06em}
+.timeline p{margin:.2em 0 0;color:var(--ink-soft);font-size:.94rem}
+
+/* quote */
+.quote{border-left:4px solid var(--gold);background:#fff;border-radius:0 var(--radius) var(--radius) 0;padding:1.1rem 1.3rem;box-shadow:0 2px 10px rgba(27,33,69,.05)}
+.quote p{color:var(--ink-soft);font-size:.98rem}
+.quote footer{font-size:.82rem;color:var(--muted)}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;font:inherit;font-weight:600;background:#fff;border:0;padding:.95rem 1.1rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;color:var(--ink)}
+.faq-q:hover{background:#fbfbfe}
+.faq-q:focus-visible{outline:3px solid var(--gold);outline-offset:-3px}
+.faq-q .ico{color:var(--brand);transition:transform .2s}
+.faq-q[aria-expanded="true"] .ico{transform:rotate(45deg)}
+.faq-a{padding:0 1.1rem 1rem;color:var(--ink-soft);font-size:.94rem;display:none}
+.faq-a.open{display:block}
+
+/* join form */
+.join{display:grid;grid-template-columns:1.05fr .95fr;gap:1.6rem;align-items:start}
+form.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow)}
+form.panel label{display:block;font-size:.86rem;font-weight:600;margin:.7rem 0 .3rem}
+form.panel input,form.panel select,form.panel textarea{width:100%;padding:.6em .8em;border:1px solid var(--line);border-radius:10px;font:inherit;font-size:.92rem;background:#fdfdff}
+form.panel input:focus,form.panel select:focus,form.panel textarea:focus{outline:3px solid rgba(232,180,74,.5);border-color:var(--gold)}
+form.panel .row{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+form.panel button{margin-top:1rem;width:100%}
+.form-msg{margin-top:.7rem;font-size:.88rem;min-height:1.4em;color:var(--brand-deep);font-weight:600}
+
+/* toast */
+#toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:.7em 1.2em;border-radius:999px;font-size:.88rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.28s;z-index:80}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{position:fixed;right:1rem;bottom:1rem;width:44px;height:44px;border-radius:50%;border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:70}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+
+/* footer */
+footer.site{background:#141936;color:#c3caea;padding:2.4rem 0 1.4rem;font-size:.9rem}
+footer.site a{color:#f1f3ff}
+footer.site .fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.6rem}
+footer.site ul{list-style:none;padding:0;margin:0}
+footer.site li{margin-bottom:.35rem}
+footer.site .bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#9aa3cc;font-size:.82rem}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .join{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  footer.site .fgrid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .toggle{display:inline-block}
+  .menu{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;padding:.5rem 1rem 1rem;gap:.15rem;display:none;box-shadow:var(--shadow)}
+  .menu.open{display:flex}
+  .menu a{padding:.7em .6em;border-radius:8px}
+  .nav{gap:.5rem;flex-wrap:wrap}
+  .nav-tools{margin-left:auto}
+  .g3,.g2{grid-template-columns:1fr}
+  .film{flex-direction:row}
+  .film img{width:96px;flex-basis:96px}
+  form.panel .row{grid-template-columns:1fr}
+  footer.site .fgrid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <nav class="wrap nav" aria-label="主导航">
+    <a class="logo" href="#top" aria-label="番茄天美丶星空 首页">
+      <span class="mark" aria-hidden="true"></span>
+      <span>番茄天美<em>丶星空</em></span>
+    </a>
+    <button class="toggle" id="navToggle" aria-expanded="false" aria-controls="menu">☰ 菜单</button>
+    <ul class="menu" id="menu">
+      <li><a href="#about" class="active">品牌主张</a></li>
+      <li><a href="#works">星空片单</a></li>
+      <li><a href="#studio">创作工坊</a></li>
+      <li><a href="#news">动态资讯</a></li>
+      <li><a href="#join">加入我们</a></li>
+      <li><a href="#faq">常见问答</a></li>
+    </ul>
+    <div class="nav-tools">
+      <a class="btn ghost" href="#works">浏览片单</a>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow" style="color:#f3c98a">Fanqie Tianmei · Starlight</span>
+        <h1 id="heroTitle">番茄天美丶星空：让每一部作品，都抵达同一片<span>星空</span></h1>
+        <p>番茄天美丶星空是一个以影视内容为核心、以创作者为纽带的星空内容品牌。我们把精选片单、幕后解析、创作工坊与放映活动放在同一处，让影迷的观看与创作者的表达彼此照见，像星光一样被更多人看见。</p>
+        <ul class="hero-tags">
+          <li>精选片单</li>
+          <li>幕后解析</li>
+          <li>创作工坊</li>
+          <li>城市放映</li>
+          <li>影迷社区</li>
+        </ul>
+        <div class="hero-cta">
+          <a class="btn" href="#works">进入星空片单</a>
+          <a class="btn ghost" href="#studio">了解创作工坊</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="品牌速览">
+        <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=70" alt="番茄天美丶星空放映厅里亮起的银幕与观众席" width="900" height="563" loading="lazy">
+        <dl>
+          <div><dt>精选片单</dt><dd>128</dd></div>
+          <div><dt>合作创作者</dt><dd>640+</dd></div>
+          <div><dt>线下放映</dt><dd>36 城</dd></div>
+        </dl>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">品牌主张</span>
+        <h2 id="aboutTitle">番茄天美丶星空，把观看变成一场共同创作</h2>
+        <p>我们相信，好的影视内容不该只在片尾字幕里结束。番茄天美丶星空以“看、聊、做”三步构建完整的内容体验：先看到值得的作品，再在社区里拆解它，最后用创作回应它。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="num">01 / LOOK</span>
+          <h3>看得见的星空片单</h3>
+          <p>编辑团队按主题、地域与情绪整理片单，从城市夜景到人物纪录，每一条推荐都注明看点与适看场景，帮助影迷在有限时间里找到真正想看的作品。</p>
+        </article>
+        <article class="card">
+          <span class="num">02 / TALK</span>
+          <h3>聊得进的光影社区</h3>
+          <p>影评、拉片笔记与导演访谈在社区内长期沉淀，评论区支持展开讨论，鼓励有依据的表达。番茄天美丶星空希望讨论围绕作品本身，而不是围绕情绪立场。</p>
+        </article>
+        <article class="card">
+          <span class="num">03 / MAKE</span>
+          <h3>做得出的创作工坊</h3>
+          <p>从分镜、剪辑到声音设计，创作工坊以短周期项目制带教，让新人用一部三分钟的短片完成从灵感落地到公开放映的全过程，作品会进入星空片单的特别单元。</p>
+        </article>
+      </div>
+
+      <div class="stats" style="margin-top:1.4rem">
+        <div><strong>128</strong><span>主题片单累计</span></div>
+        <div><strong>2,400+</strong><span>社区长评沉淀</span></div>
+        <div><strong>36</strong><span>线下放映城市</span></div>
+        <div><strong>97%</strong><span>工坊学员完成率</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">星空片单</span>
+        <h2 id="worksTitle">按主题挑选你想看的那一颗星</h2>
+        <p>片单来自番茄天美丶星空编辑部的长期观察。你可以用标签筛选，也可以直接输入关键词搜索片名或导演，结果会即时显示在前端。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="片单筛选">
+        <input id="searchInput" type="search" placeholder="搜索片名、导演或关键词…" aria-label="搜索片单">
+        <button class="chip" data-cat="all" aria-pressed="true">全部</button>
+        <button class="chip" data-cat="城市" aria-pressed="false">城市</button>
+        <button class="chip" data-cat="人物" aria-pressed="false">人物</button>
+        <button class="chip" data-cat="纪录" aria-pressed="false">纪录</button>
+        <button class="chip" data-cat="短片" aria-pressed="false">短片</button>
+      </div>
+      <p class="hint" id="filterHint" aria-live="polite">当前展示全部片单，共 6 条。</p>
+
+      <div class="grid g2" id="filmList">
+        <article class="film" data-cat="城市" data-text="夜行地图 城市 林观">
+          <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=400&q=70" alt="夜行地图短片中的城市高架与霓虹灯" loading="lazy" width="400" height="533">
+          <div>
+            <p class="meta">城市短片 · 18 分钟 · 林观</p>
+            <h3>夜行地图</h3>
+            <p>一名末班地铁司机用三年时间记录沿线的灯，镜头把城市切成流动的色块，结尾是他第一次在白天看清自己每天经过的站台。</p>
+            <div class="acts">
+              <button class="mini like" aria-pressed="false">♡ 喜欢 <span class="count">126</span></button>
+              <button class="mini save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-cat="人物" data-text="她在片场 人物 纪录片 周珂">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=400&q=70" alt="她在片场纪录片中导演在监视器前工作" loading="lazy" width="400" height="533">
+          <div>
+            <p class="meta">人物纪录 · 42 分钟 · 周珂</p>
+            <h3>她在片场</h3>
+            <p>三位女性副导演讲述片场里的调度、沟通与深夜。番茄天美丶星空跟拍四个月，留下了一份关于专业与耐心的现场笔记。</p>
+            <div class="acts">
+              <button class="mini like" aria-pressed="false">♡ 喜欢 <span class="count">248</span></button>
+              <button class="mini save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-cat="纪录" data-text="山那边的信号 纪录 张牧">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=400&q=70" alt="山那边的信号纪录片中高原上的转播天线" loading="lazy" width="400" height="533">
+          <div>
+            <p class="meta">纪录长片 · 74 分钟 · 张牧</p>
+            <h3>山那边的信号</h3>
+            <p>一座偏远转播台的守塔人，用二十年把电视信号送进山坳。影片没有旁白，只有风声与他调频时的呼吸，安静得近乎锋利。</p>
+            <div class="acts">
+              <button class="mini like" aria-pressed="false">♡ 喜欢 <span class="count">331</span></button>
+              <button class="mini save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-cat="短片" data-text="三分钟银河 短片 苏禾 动画">
+          <img src="https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?auto=format&fit=crop&w=400&q=70" alt="三分钟银河动画短片里的星空与剪影" loading="lazy" width="400" height="533">
+          <div>
+            <p class="meta">动画短片 · 3 分钟 · 苏禾</p>
+            <h3>三分钟银河</h3>
+            <p>手绘逐帧完成的星空小短片，讲述一只邮寄星光的猫。它是创作工坊第二期结业作品，也是片单里被收藏次数最多的一部。</p>
+            <div class="acts">
+              <button class="mini like" aria-pressed="false">♡ 喜欢 <span class="count">512</span></button>
+              <button class="mini save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-cat="城市" data-text="旧城取景器 城市 何斯 城市漫游">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=400&q=70" alt="旧城取景器中的电影放映机与老胶片" loading="lazy" width="400" height="533">
+          <div>
+            <p class="meta">城市漫游 · 27 分钟 · 何斯</p>
+            <h3>旧城取景器</h3>
+            <p>跟着一台老式取景器穿过待改造的街区，导演把即将消失的招牌、铁窗与街角摊位逐一定格，为城市留了一份可回看的底片。</p>
+            <div class="acts">
+              <button class="mini like" aria-pressed="false">♡ 喜欢 <span class="count">189</span></button>
+              <button class="mini save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="film" data-cat="人物" data-text="替身 人物 吴岸 幕后">
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=400&q=70" alt="替身纪录片中舞台灯光下的表演者背影" loading="lazy" width="400" height="533">
+          <div>
+            <p class="meta">人物纪录 · 36 分钟 · 吴岸</p>
+            <h3>替身</h3>
+            <p>动作替身的日常被摄像机反拍：起跳、落地、再来一次。番茄天美丶星空在片尾附上完整拍摄手记，让观众看到镜头之外的重复。</p>
+            <div class="acts">
+              <button class="mini like" aria-pressed="false">♡ 喜欢 <span class="count">207</span></button>
+              <button class="mini save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- STUDIO -->
+  <section id="studio" aria-labelledby="studioTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">创作工坊</span>
+        <h2 id="studioTitle">番茄天美丶星空创作工坊：四步把灵感拍成片</h2>
+        <p>工坊以项目制推进，每期限 24 人，周期六周。我们不承诺速成，只保证每一步都有可交付的成果，以及一次真实的公开放映。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card"><span class="pill">第一至二周</span><h3>选题与拆片</h3><p>从一句想说的话出发，拆解三部同类型短片，完成选题陈述与参考片单。导师会给出修改意见，帮你把模糊的想法变成可执行的方案。</p></article>
+        <article class="card"><span class="pill">第三至四周</span><h3>拍摄与调度</h3><p>小组分工完成勘景、分镜与拍摄。工坊提供基础收音与灯光设备，重点训练现场沟通、时间分配与突发情况处理。</p></article>
+        <article class="card"><span class="pill">第五至六周</span><h3>剪辑与放映</h3><p>完成粗剪、精剪与声音设计，输出成片。结业当晚在合作放映空间公开放映，并进入番茄天美丶星空星空片单的短片单元。</p></article>
+      </div>
+      <blockquote class="quote" style="margin-top:1.4rem">
+        <p>“我原本以为最难的是拍，后来发现最难的是决定不拍什么。工坊让我第一次把一条三分钟的片子从头到尾做完，那之后再看别人的电影，眼睛完全不一样了。”</p>
+        <footer>—— 第二期学员 · 苏禾，《三分钟银河》导演</footer>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">动态资讯</span>
+        <h2 id="newsTitle">星空之下，最近发生的事</h2>
+        <p>片单更新、工坊招募与城市放映的信息会在这里同步，所有活动均对社区成员开放报名。</p>
+      </div>
+      <div class="grid g2">
+        <div>
+          <ul class="timeline">
+            <li>
+              <time datetime="2026-11-28">2026 年 11 月 28 日</time>
+              <p><strong>冬季片单「夜行与灯火」上线。</strong>番茄天美丶星空收录 14 部城市夜题材作品，其中 5 部为工坊学员新作，片单可在星空片单页按“城市”标签查看。</p>
+            </li>
+            <li>
+              <time datetime="2026-11-12">2026 年 11 月 12 日</time>
+              <p><strong>第五期创作工坊开放报名。</strong>本期主题为“三分钟之内”，面向零基础与有经验的创作者同时开放，报名需提交一段 200 字以内的创作自述。</p>
+            </li>
+            <li>
+              <time datetime="2026-10-30">2026 年 10 月 30 日</time>
+              <p><strong>六城联合放映完成。</strong>《山那边的信号》在六个城市完成小规模放映，映后有 40 分钟现场交流，观众提问集中在纪录片的拍摄伦理。</p>
+            </li>
+            <li>
+              <time datetime="2026-10-08">2026 年 10 月 8 日</time>
+              <p><strong>社区长评突破 2400 篇。</strong>番茄天美丶星空为优质影评新增“拉片笔记”分类，支持逐镜头标注，方便创作者互相学习。</p>
+            </li>
+          </ul>
+        </div>
+        <div class="grid" style="gap:1.2rem;align-content:start">
+          <article class="card">
+            <span class="pill">片单观察</span>
+            <h3>为什么我们反复回到夜景</h3>
+            <p>夜里的城市更容易显出结构与人的关系。灯是秩序，影子是缝隙。这一季的片单没有刻意追求“好看”，而是想让观众看见那些白天被忽略的角落。</p>
+          </article>
+          <article class="card">
+            <span class="pill">创作者说</span>
+            <h3>把设备清单减到最少</h3>
+            <p>工坊常被问“需要什么机器”。我们的回答是：先确定你要记录的那件事，再决定带什么。限制条件往往比器材更能逼出表达。</p>
+          </article>
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="番茄天美丶星空放映现场观众席与银幕" style="border-radius:16px;width:100%;object-fit:cover;aspect-ratio:16/9" loading="lazy" width="900" height="506">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">加入我们</span>
+        <h2 id="joinTitle">成为番茄天美丶星空的一员</h2>
+        <p>无论你想看片、写影评、还是亲手拍一部短片，都可以从这里开始。填写基本信息后，我们会按你选择的方向发送对应的参与指引。</p>
+      </div>
+      <div class="join">
+        <div>
+          <h3>三种参与方式</h3>
+          <p><strong>影迷：</strong>订阅每周片单简报，参与社区讨论与线下放映，获得优先报名席位。</p>
+          <p><strong>作者：</strong>提交影评或拉片笔记，通过审核后进入作者库，作品会出现在星空片单的延伸阅读区。</p>
+          <p><strong>创作者：</strong>报名创作工坊或投递已完成短片，入选作品将获得放映与推荐资源。</p>
+          <p style="color:var(--muted);font-size:.9rem">我们重视真实的信息与持续的参与。所有申请会在一周内收到回复，未通过也会说明原因。</p>
+          <div class="acts" style="display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.8rem">
+            <button class="mini" id="shareBtn" type="button">分享本页</button>
+            <button class="mini" id="copyBtn" type="button">复制链接</button>
+          </div>
+        </div>
+        <form class="panel" id="joinForm" novalidate>
+          <label for="name">称呼</label>
+          <input id="name" name="name" type="text" placeholder="怎么称呼你" required>
+          <label for="contact">联系方式</label>
+          <input id="contact" name="contact" type="text" placeholder="邮箱或社交账号" required>
+          <div class="row">
+            <div>
+              <label for="role">参与方向</label>
+              <select id="role" name="role">
+                <option>影迷</option>
+                <option>作者</option>
+                <option>创作者</option>
+              </select>
+            </div>
+            <div>
+              <label for="city">所在城市</label>
+              <input id="city" name="city" type="text" placeholder="例如：杭州">
+            </div>
+          </div>
+          <label for="note">想说的话</label>
+          <textarea id="note" name="note" rows="3" placeholder="简单介绍你关注的作品或创作方向"></textarea>
+          <button class="btn" type="submit">提交申请</button>
+          <p class="form-msg" id="formMsg" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faqTitle">关于番茄天美丶星空的疑问</h2>
+      </div>
+      <div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">番茄天美丶星空是什么类型的品牌？<span class="ico">＋</span></button>
+          <div class="faq-a"><p>它是以影视内容为核心的内容品牌，围绕精选片单、幕后解析、创作工坊与线下放映展开，服务影迷与创作者两类人群。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">观看片单需要注册吗？<span class="ico">＋</span></button>
+          <div class="faq-a"><p>浏览片单与影评无需注册。收藏、点赞与报名工坊需要填写一次基本信息，以便同步你的参与记录。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">创作工坊对零基础友好吗？<span class="ico">＋</span></button>
+          <div class="faq-a"><p>友好。每期都会保留一定比例给零基础学员，课程从选题与拆片开始，设备由工坊统一提供，重点是完成而不是完美。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何投稿影评或短片？<span class="ico">＋</span></button>
+          <div class="faq-a"><p>在“加入我们”选择“作者”或“创作者”方向并填写联系方式，编辑会回复具体格式要求。通过审核的作品会进入社区或片单延伸单元。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">线下放映在哪些城市举办？<span class="ico">＋</span></button>
+          <div class="faq-a"><p>目前覆盖 36 个城市，以合作放映空间为主。具体场次会提前在动态资讯中公布，社区成员可获得优先报名。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <h3>番茄天美丶星空</h3>
+        <p>以星空为名的影视内容品牌。我们把片单、讨论与创作放在一起，让好作品被看见得更久一点。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#about">品牌主张</a></li>
+          <li><a href="#works">星空片单</a></li>
+          <li><a href="#studio">创作工坊</a></li>
+          <li><a href="#news">动态资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与</h3>
+        <ul>
+          <li><a href="#join">加入我们</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#works">投稿作品</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bottom">
+      <span>© 2026 番茄天美丶星空 · 星空影视内容品牌</span>
+      <span>本页内容为品牌展示用途</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"番茄天美丶星空",
+  "alternateName":"番茄天美星空",
+  "description":"番茄天美丶星空是面向影迷与创作者的星空影视内容品牌，提供精选片单、幕后解析、创作工坊与线下放映。",
+  "foundingDate":"2021",
+  "areaServed":"CN",
+  "knowsAbout":["星空片单","影视创作","幕后解析","线下放映"],
+  "sameAs":[]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"番茄天美丶星空",
+  "url":"https://example.com/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var menu=document.getElementById('menu');
+  navToggle.addEventListener('click',function(){
+    var open=menu.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  menu.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      menu.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰ 菜单';
+      Array.prototype.forEach.call(menu.querySelectorAll('a'),function(a){a.classList.remove('active');});
+      e.target.classList.add('active');
+    }
+  });
+
+  /* 片单筛选 + 搜索 */
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var films=Array.prototype.slice.call(document.querySelectorAll('#filmList .film'));
+  var searchInput=document.getElementById('searchInput');
+  var hint=document.getElementById('filterHint');
+  var curCat='all';
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    films.forEach(function(f){
+      var catOk=curCat==='all'||f.getAttribute('data-cat')===curCat;
+      var text=(f.getAttribute('data-text')||'')+' '+f.textContent.toLowerCase();
+      var qOk=!q||text.toLowerCase().indexOf(q)>-1;
+      var show=catOk&&qOk;
+      f.classList.toggle('hidden',!show);
+      if(show)shown++;
+    });
+    hint.textContent='当前展示 '+shown+' 条片单'+(q?'，关键词“'+searchInput.value.trim()+'”':'')+'。';
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      c.setAttribute('aria-pressed','true');
+      curCat=c.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  /* 点赞 / 收藏 */
+  films.forEach(function(f){
+    var like=f.querySelector('.like');
+    var save=f.querySelector('.save');
+    if(like){
+      like.addEventListener('click',function(){
+        var pressed=like.getAttribute('aria-pressed')==='true';
+        var countEl=like.querySelector('.count');
+        var n=parseInt(countEl.textContent,10);
+        if(pressed){
+          like.setAttribute('aria-pressed','false');
+          like.firstChild.nodeValue='♡ 喜欢 ';
+          countEl.textContent=n-1;
+        }else{
+          like.setAttribute('aria-pressed','true');
+          like.firstChild.nodeValue='♥ 已喜欢 ';
+          countEl.textContent=n+1;
+          toast('已喜欢《'+f.querySelector('h3').textContent+'》');
+        }
+      });
+    }
+    if(save){
+      save.addEventListener('click',function(){
+        var pressed=save.getAttribute('aria-pressed')==='true';
+        save.setAttribute('aria-pressed',pressed?'false':'true');
+        save.textContent=pressed?'☆ 收藏':'★ 已收藏';
+        toast(pressed?'已取消收藏':'已加入收藏：'+f.querySelector('h3').textContent);
+      });
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var expanded=q.getAttribute('aria-expanded')==='true';
+      q.setAttribute('aria-expanded',expanded?'false':'true');
+      var panel=q.nextElementSibling;
+      if(panel)panel.classList.toggle('open',!expanded);
+    });
+  });
+
+  /* 分享 / 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){toast('链接已复制');},function(){toast('复制失败，请手动复制地址栏');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');toast('链接已复制');}catch(e){toast('复制失败，请手动复制地址栏');}
+      document.body.removeChild(ta);
+    }
+  });
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,url:location.href}).catch(function(){});
+    }else{
+      toast('请复制地址栏链接分享给朋友');
+    }
+  });
+
+  /* 表单反馈 */
+  var form=document.getElementById('joinForm');
+  var formMsg=document.getElementById('formMsg');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=document.getElementById('name').value.trim();
+    var contact=document.getElementById('contact').value.trim();
+    if(!name||!contact){
+      formMsg.textContent='请填写称呼与联系方式后再提交。';
+      return;
+    }
+    formMsg.textContent='提交成功，我们会在一周内回复你。';
+    toast('申请已提交');
+    form.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>480);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
